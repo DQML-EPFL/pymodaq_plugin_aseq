@@ -13,7 +13,7 @@ import numpy as np
 from pymodaq_plugins_aseq.hardware.aseq_lr1_wrapper import N_PIX
 
 SERVER_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "aseq_lr1_server.py")
-DEFAULT_PYTHON32 = r"C:\Python\Miniconda\envs\aseq32\python.exe"
+DEFAULT_PYTHON32 = r"" #here give the path of your local 32-bytes python environment which runs the ASEQ.
 
 
 class LR1Remote:
