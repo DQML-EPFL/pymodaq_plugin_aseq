@@ -5,7 +5,7 @@ import time
 
 import numpy as np
 
-DEFAULT_DLL_PATH = r"C:\Users\DQML-LAB\Documents\aseq control\adcDLL1.dll"
+DEFAULT_DLL_PATH = r""  # complete with your dll file path -> to download from https://aseq-instruments.com/Software/Soft_14bits/VC%2B%2B_DLL_use/
 
 N_PIX = 3653              # elements of the spectrum array
 START_PIX, END_PIX = 0, 3652
